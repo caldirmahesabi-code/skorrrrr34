@@ -1,2 +1,0 @@
-# skorrrrr34
-dsfdsfdsf
